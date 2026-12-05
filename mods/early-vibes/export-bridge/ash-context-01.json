@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "id": "ash-context-01",
+  "buildId": "26774878",
+  "assets": [
+    {"path": "/Game/ITR2/Levels/_GameplayLevels/Forest/L_Forest_LightScenario.umap", "export": "properties"},
+    {"path": "/Game/ITR2/Levels/_GameplayLevels/Forest/L_Forest_LA_Dressing.umap", "export": "properties"},
+    {"path": "/Game/ITR2/Levels/_GameplayLevels/Forest/L_Forest_GDPoints.umap", "export": "properties"},
+    {"path": "/Game/ITR2/Levels/_GameplayLevels/Forest/L_Forest_Transit.umap", "export": "properties"},
+    {"path": "/Game/ITR2/Levels/_GameplayLevels/Forest/L_Forest_Anomalies.umap", "export": "properties"},
+    {"path": "/Game/ITR2/Particles/Materials/MI_AshParticles.uasset", "export": "properties"}
+  ]
+}

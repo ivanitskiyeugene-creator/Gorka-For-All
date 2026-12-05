@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "radius-materials-03",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/Materials/MI_Radius_Sphere.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/Materials/MI_RadiusInnerRing.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/Materials/MI_Radius_InnerGlowCircle.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/Materials/M_DetailedRadiusRings.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/T_RadiusRingsMask_Blur.uasset", "export": "raw"}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "itr1-sky-castle-01",
+  "game": "itr1",
+  "buildId": "12525739",
+  "assets": [
+    {
+      "path": "/Game/ART/TEXTURES/t_noise.uasset",
+      "export": "both"
+    },
+    {
+      "path": "/Game/ART2/Environment/SkySphere_Radius/M_SkySphere_Radius_02.uasset",
+      "export": "both"
+    },
+    {
+      "path": "/Game/ART2/Environment/SkySphere_Radius/SM_Radius_Debris_Halo_01_a.uasset",
+      "export": "both"
+    },
+    {
+      "path": "/Game/ART2/Environment/SkySphere_Radius/SM_SkySphere_Radius_02.uasset",
+      "export": "both"
+    },
+    {
+      "path": "/Game/ART2/Environment/SkySphere_Radius/T_RadiusEffect_Debris_Sky_01_c.uasset",
+      "export": "both"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "uniforms-albedo-standard-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Male_Body_Test_01.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/Jacket_texturing_Jacket_BaseColor.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/Jacket_texturing_Arms_BaseColor.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/Jacket_texturing_Pants_BaseColor.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/Jacket_texturing_PlayerColor_BaseColor.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/Texturing_Kneepad_BaseColor.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Material/Boots.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/TestBodyModel/Test_Assets/Textures/Texturing_Boots_BaseColor.uasset", "export": "raw"}
+  ]
+}

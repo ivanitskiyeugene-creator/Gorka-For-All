@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "itr1-sky-worlds-01",
+  "game": "itr1",
+  "buildId": "12525739",
+  "assets": [
+    {"path": "/Game/ITR/Levels/Zone/Buffer/L_Zone_Buffer_LightScenario_01.umap", "export": "properties"},
+    {"path": "/Game/ITR/Levels/Zone/Construct/L_Zone_Construct_LightScenario_01.umap", "export": "properties"},
+    {"path": "/Game/ITR/Levels/Zone/Kolhoz/L_Zone_Kolhoz_LightScenario_02.umap", "export": "properties"},
+    {"path": "/Game/ITR/Levels/Zone/Castle/L_Zone_Castle_LightScenario_01.umap", "export": "properties"}
+  ]
+}

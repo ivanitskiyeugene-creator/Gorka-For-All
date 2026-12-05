@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "pc-pouch-fit-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Vests/BP_Vest_Modular_Sand.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/BPA_RadiusStaticMeshItemBase.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Characters/Backpack/Mesh/SM_VestWeightTracker_03_2_A1855E60.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Characters/Backpack/Material/MI_WeighterVest_02.uasset",
+      "export": "raw"
+    }
+  ]
+}

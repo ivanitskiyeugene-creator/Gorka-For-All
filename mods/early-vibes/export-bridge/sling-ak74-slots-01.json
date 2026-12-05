@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "sling-ak74-slots-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/AK/BPC_WMS_AK_Handle.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/AK74/BPC_WMS_AK74_Barrel.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/AK74_AKM/BPC_WMS_AK74_Stock.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/AK74_AKM/BPC_WMS_AK74_HandGuard.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/AK74_AKM/BPC_WMS_AK74_Lid.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/AK/BPC_AS_AK_Muzzles.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Attachments/Muzzles/AK/BP_MuzzleAK_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Attachments/MuzzleDevices/MuzzleAK74/SM_AK74_MUZZLE.uasset",
+      "export": "raw"
+    }
+  ]
+}

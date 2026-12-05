@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "v45-big-flashlight-01",
+  "buildId": "26774878",
+  "assets": [
+    {"path": "/Game/ITR1/Art/Weapons/Attachments/RifleFlashlight/SM_predator_pro_picatiny.uasset", "export": "both"},
+    {"path": "/Game/ITR1/Art/Weapons/Attachments/RifleFlashlight/MI_Item_RifleFlashlight.uasset", "export": "both"},
+    {"path": "/Game/ITR1/Art/Weapons/Attachments/RifleFlashlight/predator_pro_BaseColor.uasset", "export": "raw"},
+    {"path": "/Game/ITR1/Art/Weapons/Attachments/RifleFlashlight/predator_pro_Normal.uasset", "export": "raw"}
+  ]
+}

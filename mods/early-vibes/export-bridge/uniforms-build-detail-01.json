@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "uniforms-build-detail-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Material/MI_Player_Body_LODX_01.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/LODX/T_Player_Body_LODX_01_C.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/TestBodyModel/Test_Assets/Material/Gloves_M.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Hand/Hand_ITR1/Textures/T_Character_Gloves_01_n.uasset", "export": "raw"}
+  ]
+}

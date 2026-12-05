@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "ea-pouch-vests-01",
+  "game": "itr2-ea",
+  "sourceFingerprint": "496d3c98cc8a533c2e0493372badd6c9f2b9ac99118d06ba088ae1d816feef2f",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Vests/BP_Vest_Classic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Vests/BP_Vest_ClassicExpanded.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Vests/BP_Vest_FrontGun_Only.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Vests/BP_Vest_FrontGun_n_Pistol.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Vests/BP_Vest_Pistols.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Vests/BP_Vest_Start.uasset",
+      "export": "raw"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "tablet-town-route-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Configurations/DA_MissionsConfig.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/UI/Map/WBPC_CustomMarker.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/UI/Map/WBPC_SB_PlayerPosition.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Misc/MapTextures/M_LevelMap.uasset", "export": "raw"}
+  ]
+}

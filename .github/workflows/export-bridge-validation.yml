@@ -1,0 +1,83 @@
+name: Export Bridge validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['**']
+    paths:
+      - 'mods/early-vibes/export-bridge/**'
+      - '.github/workflows/export-bridge-validation.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  windows-build-publish-test:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install .NET 10 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore pinned dependencies
+        shell: pwsh
+        run: |
+          dotnet --info
+          dotnet restore .\mods\early-vibes\export-bridge\ExportBridge.csproj `
+            --source https://api.nuget.org/v3/index.json --nologo
+          if ($LASTEXITCODE -ne 0) { throw 'NuGet restore failed.' }
+
+      - name: Verify restored CUE4Parse package identity
+        shell: pwsh
+        run: |
+          $packageDir = Join-Path $env:USERPROFILE '.nuget\packages\cue4parse\1.2.2.202611'
+          if (-not (Test-Path -LiteralPath (Join-Path $packageDir '.nupkg.sha512'))) {
+            throw 'Pinned CUE4Parse 1.2.2.202611 package was not restored.'
+          }
+          Write-Host 'Restored package: CUE4Parse 1.2.2.202611 from the explicit nuget.org source.'
+          Get-Content -LiteralPath (Join-Path $packageDir '.nupkg.sha512')
+          $archive = Get-ChildItem -LiteralPath $packageDir -Filter '*.nupkg' -File | Select-Object -First 1
+          if ($archive) { Get-FileHash -LiteralPath $archive.FullName -Algorithm SHA256 }
+
+      - name: Standard .NET build
+        shell: pwsh
+        run: |
+          dotnet build .\mods\early-vibes\export-bridge\ExportBridge.csproj `
+            --configuration Release --no-restore --nologo
+          if ($LASTEXITCODE -ne 0) { throw 'Standard .NET build failed.' }
+
+      - name: Bridge self-test on Windows
+        shell: pwsh
+        run: |
+          dotnet run --project .\mods\early-vibes\export-bridge\ExportBridge.csproj `
+            --configuration Release --no-build --no-restore -- --self-test
+          if ($LASTEXITCODE -ne 0) { throw 'Windows Bridge self-test failed.' }
+
+      - name: Self-contained Windows x64 publish
+        shell: pwsh
+        run: |
+          $publishDir = Join-Path $env:RUNNER_TEMP 'export-bridge-win-x64'
+          dotnet publish .\mods\early-vibes\export-bridge\ExportBridge.csproj `
+            --configuration Release --runtime win-x64 --self-contained true `
+            -p:OutputType=WinExe -p:RestoreSources=https://api.nuget.org/v3/index.json `
+            --output $publishDir --nologo
+          if ($LASTEXITCODE -ne 0) { throw 'Self-contained win-x64 publish failed.' }
+          $exe = Join-Path $publishDir 'EarlyVibes.ExportBridge.exe'
+          if (-not (Test-Path -LiteralPath $exe -PathType Leaf)) { throw 'Published Windows executable is missing.' }
+          $required = @('EarlyVibes.ExportBridge.exe', 'EarlyVibes.ExportBridge.dll',
+            'EarlyVibes.ExportBridge.deps.json', 'EarlyVibes.ExportBridge.runtimeconfig.json')
+          foreach ($name in $required) {
+            if (-not (Test-Path -LiteralPath (Join-Path $publishDir $name) -PathType Leaf)) {
+              throw "Published output is missing $name."
+            }
+          }
+          Get-Item -LiteralPath $exe | Select-Object FullName, Length
+          & $exe --self-test
+          if ($LASTEXITCODE -ne 0) { throw 'Published Windows executable self-test failed.' }

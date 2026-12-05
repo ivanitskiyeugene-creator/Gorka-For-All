@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "itr2-sky-town-source-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/Art/Environment/Ambient/SkySphere/BP_SkyController.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Levels/_GameplayLevels/Town/SQ_Town_DayNightCycle_RainyDayTest.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/MaterialLibrary/Sky/MI_TownSky.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Environment/Ambient/Sky/Ultra_Dynamic_Sky_Sphere.uasset",
+      "export": "raw"
+    }
+  ]
+}

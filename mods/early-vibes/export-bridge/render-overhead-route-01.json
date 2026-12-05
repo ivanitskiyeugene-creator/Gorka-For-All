@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "render-overhead-route-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/BPs/Player/BP_RadiusPlayerController.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Player/BP_RadiusPlayerCharacter_Menu.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Player/BPC_PlayerPostProcess.uasset", "export": "raw"}
+  ]
+}

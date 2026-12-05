@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "sling-mosin-fit-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Mosin/BP_Mosin_modular.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Mosin/Mosin_parts/BP_Mosin_LongStock_Wood.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Mosin/Mosin_parts/BP_Mosin_Barrel_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/Mosin_Rifle/MosinParts/Mosin_Receiver/Mosin_Rifle_Receiver.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/Mosin_Rifle/MosinParts/Barrel_long/WP_Mosin_Rifle_barrel_long_01.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/Mosin_Rifle/MosinParts/Stock_classic/WP_Mosin_Rifle_Stock_classic_01.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/Mosin_Rifle/MosinParts/Stock_classic/T_WP_Mosin_Rifle_Stock_classic_01_C.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/Mosin_Rifle/MosinParts/Mosin_Receiver/T_WP_Mosin_Rifle_Receiver_01_C.uasset",
+      "export": "raw"
+    }
+  ]
+}

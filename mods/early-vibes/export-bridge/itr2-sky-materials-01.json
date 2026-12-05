@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "itr2-sky-materials-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/MaterialLibrary/MasterMaterials/M_SkySpherePseudoVolumetric.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Environment/Ambient/Sky/M_Sky_Panning_Clouds2.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/MaterialLibrary/Sky/MI_ForestSky.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/MaterialLibrary/Sky/MI_PeninsulaSky.uasset",
+      "export": "raw"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "id": "render-overhead-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/BPs/Player/BPC_SpectatorCam.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Misc/VRSpectator/BP_VrSpectator.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/UI/MainMenu/Block/WBP_SpectatorSettings.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Misc/ShadersPrewarm/BP_ShadersPrewarmController.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Misc/ShadersPrewarm/RT_ShadersPrewarmRenderTarget.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Game/BP_RadiusGameInstance.uasset", "export": "raw"}
+  ]
+}

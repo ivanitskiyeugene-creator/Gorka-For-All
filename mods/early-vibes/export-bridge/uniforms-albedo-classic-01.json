@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "uniforms-albedo-classic-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Gorka_01/SKM_Player_Body_Gorka_01_a.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Gorka_01/Textures/T_Gorka_Body_01_C.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Gorka_01/Textures/T_Gorka_Arms_01_C.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Gorka_01/Textures/T_Gorka_Pants_01_C.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Gorka_01/Textures/T_Boots_02_C.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/UI/ItemPreview/T_ItemPreview_BP_OutfitExplorer_SP.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/UI/ItemPreview/T_ItemPreview_BP_WorkWear.uasset", "export": "raw"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "id": "fragment-v20-fx-candidates-06",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/VFX/NS_Fragment3Explosion.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/VFX/M_FragmentExplosion.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/VFX/MI_ExplosionLightnings.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/VFX/MI_FragmentExplosionGlow.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/VFX/T_FragmentExplosionGlow.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/VFX/T_FragmentExplosionGradient.uasset", "export": "properties"}
+  ]
+}

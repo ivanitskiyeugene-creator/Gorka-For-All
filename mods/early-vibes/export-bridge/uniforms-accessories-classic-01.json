@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "uniforms-accessories-classic-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Player_Face_01/SKM_Player_Face_01_e.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Hand/Hand_ITR1/Textures/T_Character_Gloves_01_c.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Hand/Hand_ITR1/Textures/T_Character_Gloves_01_c_right.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Player_Face_01/Textures/T_Player_EyeIrisR_BC.uasset", "export": "raw"}
+  ]
+}

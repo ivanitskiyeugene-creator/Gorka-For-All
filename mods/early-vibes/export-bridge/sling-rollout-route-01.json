@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "sling-rollout-route-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Vityaz/BP_Vityaz_Modular.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/M4A1/BP_M4A1_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/G36/BP_G36_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Saiga/BP_Saiga_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/IZh-27/BP_Iz27_FullModular.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/BenelliM2/BP_BenelliM2_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Remington700/BP_R700_modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/G3/BP_G3_Standart_Modular_Base.uasset",
+      "export": "raw"
+    }
+  ]
+}

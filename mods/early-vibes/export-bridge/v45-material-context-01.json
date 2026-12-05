@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "v45-material-context-01",
+  "buildId": "26774878",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Items/Weapons/Rifles/AS_Val/Materials/M_WP_AS_Val_Mag.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Items/Weapons/Attachments/Flashlight01/T_Attach_Flashlight_Emissive.uasset", "export": "raw"}
+  ]
+}

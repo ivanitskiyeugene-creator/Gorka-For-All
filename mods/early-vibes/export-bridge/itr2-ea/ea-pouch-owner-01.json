@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "ea-pouch-owner-01",
+  "game": "itr2-ea",
+  "sourceFingerprint": "496d3c98cc8a533c2e0493372badd6c9f2b9ac99118d06ba088ae1d816feef2f",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/HolstersAndHolders/BP_HolderVolume.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Characters/Pouche/Vest_Pouch/TacticalPouch.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/BP_Vest_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Configurations/Infos/DT_GeneralItemInfos.uasset",
+      "export": "raw"
+    }
+  ]
+}

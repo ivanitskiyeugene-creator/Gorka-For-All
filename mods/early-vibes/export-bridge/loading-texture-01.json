@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "id": "loading-texture-01",
+  "buildId": "26774878",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Misc/Splash01.uasset", "export": "raw"}
+  ]
+}

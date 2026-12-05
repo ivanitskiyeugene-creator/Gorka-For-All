@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "pc-pouch-compare-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/BPC_WeightTrackerComponent.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Modules/BPA_Module_DropPouch.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Modules/Sand/BP_Module_DropPouch_Sand.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/BP_Vest_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Characters/Backpack/Material/Weigher.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Characters/Backpack/Material/Weigher_Inst.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Characters/Backpack/Mesh/SM_VestWeightTracker.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Characters/Backpack/Mesh/SM_BackpackWeightTracker.uasset",
+      "export": "raw"
+    }
+  ]
+}

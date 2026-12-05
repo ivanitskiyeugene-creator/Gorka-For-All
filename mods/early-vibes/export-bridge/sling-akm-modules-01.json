@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "sling-akm-modules-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK_Parts/AK74_AKM_Parts/BP_AK74_AKM_Stock_Wood_1.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK_Parts/AK74_AKM_Parts/BP_AK74_Akm_Handguard_Wood1.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK_Parts/AK74_AKM_Parts/BP_AkM_Lid_Basic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK_Parts/BP_Ak_AKM_Handle_Basic_1.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AKM/Mag/A_WP_AKM_Mag.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AKM/BP_AKM_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AKM/BP_AKM_Mag.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AKM/WP_AKM_Stock_Var2.uasset",
+      "export": "raw"
+    }
+  ]
+}

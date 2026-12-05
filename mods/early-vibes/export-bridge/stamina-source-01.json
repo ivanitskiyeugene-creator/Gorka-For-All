@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "stamina-source-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Configurations/DA_PlayerConfig.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Configurations/Curve_OverweightMovementSlowdown.uasset", "export": "raw"}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "sling-ak74-body-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK74/BP_AK74_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK74/AK74_Parts/BP_Ak74_Barrel_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK74/BP_AK_74_Mag_Red.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/SK_AK74_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Mag/SK_AK74_MAG_Red.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/WP_AK74_Dovetail.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/WP_AK74_Parts_WP_AK74_Receviver_Cover_Classic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/WP_AK74_Parts_WP_AK74_Receiver_Sight.uasset",
+      "export": "raw"
+    }
+  ]
+}

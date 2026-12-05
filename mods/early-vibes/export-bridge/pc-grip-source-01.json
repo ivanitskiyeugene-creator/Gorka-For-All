@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "pc-grip-source-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/BPs/Items/Melee/BP_knife.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Items/Melee/BP_knife_SP.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Items/Weapons/Melee/Knife01/Knife.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Configurations/Input/RadiusInputContext_Common.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Configurations/Input/RadiusInputContext_LeftHanded.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Configurations/Input/RadiusInputContext_RightHanded.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Configurations/Infos/DT_HandSocketInfos.uasset", "export": "raw"}
+  ]
+}

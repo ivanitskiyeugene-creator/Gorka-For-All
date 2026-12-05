@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "uniforms-cloth-normals-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/Jacket_texturing_Jacket_Normal.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/Jacket_texturing_Arms_Normal.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/Jacket_texturing_Pants_Normal.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/Texturing_Kneepad_Normal.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Gorka_01/Textures/T_Gorka_Body_01_N.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Gorka_01/Textures/T_Gorka_Arms_01_N.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Gorka_01/Textures/T_Gorka_Pants_01_N.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Gorka_01/Textures/T_Boots_02_N.uasset", "export": "raw"}
+  ]
+}

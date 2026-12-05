@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "uniforms-build-scope-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Casual/SKM_Male_Body_Casual_Hand_01.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Casual/SKM_Male_Body_Casual_01.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_Casual/Materials/Mi_Male_Body_Casual_Brace_01_a.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Items/Outfits/BPA_OutfitItemBase.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Player/BPC_AS_Outfit.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Player/BP_RadiusPlayerCharacter_Gameplay.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Items/Outfits/BP_OutfitExplorerBasic.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/Items/Outfits/BP_OutfitExplorer_SP.uasset", "export": "raw"}
+  ]
+}

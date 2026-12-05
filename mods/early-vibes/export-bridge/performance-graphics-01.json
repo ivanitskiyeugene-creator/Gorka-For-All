@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "performance-graphics-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/UI/MainMenu/Structure/WBP_MM_Setting.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/SignificanceDefinitions/BP_OptimizationDefinition_Niagara.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Misc/Environment/PCGGraphs_v2/DataAssets/DA_FoliageSettings.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Environment/Nature/DryGrass_02/FT_Plants_DryGrass_02_a.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Environment/Nature/Trees/NorwaySpruce/GroundScatter/FT_Fir_GroundScatter_01_a.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Environment/Nature/Trees/Pines/FT_Pine_01.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Misc/Environment/BP_Environment_Ash.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Misc/Environment/Niagara/NS_Environment_Ash_02_a.uasset",
+      "export": "raw"
+    }
+  ]
+}

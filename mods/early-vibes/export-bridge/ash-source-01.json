@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "ash-source-01",
+  "assets": [
+    {"path": "/Game/ITR2/BPs/Misc/Environment/BP_Environment_Ash.uasset", "export": "both"},
+    {"path": "/Game/ITR2/BPs/Misc/Environment/Niagara/NS_Environment_Ash_02_a.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/VFX/Environment/NS_FloatingAsh.uasset", "export": "both"}
+  ]
+}

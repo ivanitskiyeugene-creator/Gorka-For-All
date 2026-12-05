@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "uniforms-accessories-standard-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Player_Face_01/SKM_Player_Face_01_c.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/T_Hat_C.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/T_Glasses_C.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Textures/T_Balaclav_C.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Player_Face_01/Textures/T_Player_Face_01_C.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Hand/Hand_01/Textures/Gloves_Textures_Gloves_BaseColor.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Hand/Hand_01/Textures/Gloves_Textures_Modules_BaseColor.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Hand/Hand_01/Textures/Br_Texturing_Bracelet_BaseColor.uasset", "export": "raw"}
+  ]
+}

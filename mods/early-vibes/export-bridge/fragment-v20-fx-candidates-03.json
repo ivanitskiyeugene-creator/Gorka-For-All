@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "fragment-v20-fx-candidates-03",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/Fragment_sphere_FragmentMesh_001.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/FX_Mesh/FragmentMesh_FX_0.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/FX_Mesh/FragmentMesh_FX_1.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/FX_Mesh/FragmentMesh_FX_2.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/SM_Fragment3Core.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/VFX/SM_Fragment3Explosion.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/VFX/SM_Fragment_Footsteps_Effect_01_a.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Characters/Mimic/Fragment/VFX/SM_FragmentExplosionRing.uasset", "export": "properties"}
+  ]
+}

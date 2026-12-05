@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "shadow-budget-context-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Levels/_GameplayLevels/Forest/L_Forest_LightScenario.umap", "export": "properties"},
+    {"path": "/Game/ITR2/Levels/_GameplayLevels/Town/L_Town_LightScenario.umap", "export": "properties"},
+    {"path": "/Game/ITR2/Levels/_GameplayLevels/Hub/L_Hub_Lighting.umap", "export": "properties"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "sling-mosin-modules-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Mosin/BP_Mosin_Mag_Internal.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Mosin/Mosin_parts/BP_Mosin_ForeSight.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/Mosin_Rifle/MosinParts/Mosin_Mag/Mosin_Rifle_Mag.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/Mosin_Rifle/MosinParts/Mosin_Receiver/WP_Mosin_Rifle_Sight_01.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/Mosin_Rifle/MosinParts/Mosin_Mag/T_WP_Mosin_Rifle_Mag_classic_01_C.uasset",
+      "export": "raw"
+    }
+  ]
+}

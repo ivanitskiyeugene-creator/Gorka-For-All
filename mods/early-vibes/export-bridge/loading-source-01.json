@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "loading-source-01",
+  "buildId": "26774878",
+  "assets": [
+    {"path": "/Game/ITR2/BPs/Game/BP_RadiusGameInstance.uasset", "export": "both"},
+    {"path": "/Game/ITR2/BPs/Game/Splash/WBP_LoadingTip.uasset", "export": "both"},
+    {"path": "/Game/ITR2/BPs/Game/Splash/RT_Splash.uasset", "export": "both"},
+    {"path": "/Game/ITR2/BPs/UI/Misc/W_LoadingScreen_Spectator.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Misc/Splash01.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Misc/Splash02.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Levels/L_Startup.umap", "export": "properties"},
+    {"path": "/Game/ITR2/Levels/Transition/Transition.umap", "export": "properties"}
+  ]
+}

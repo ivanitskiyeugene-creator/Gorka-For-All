@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "radius-models-01",
+  "buildId": "26774878",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/BP_RadiusSphere.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/BP_RadiusSphereSchool.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/Meshes/SM_Radius_MainSphere.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/Meshes/SM_Radius_OuterCircle.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/Meshes/SM_Radius_InnerCircle.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/Meshes/SM_Radius_InnerCircleLight.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/Materials/MI_DetailedRadiusRings.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Environment/Radius/RadiusSphere/Materials/MI_DetailedRadiusRingsSchool.uasset", "export": "both"}
+  ]
+}

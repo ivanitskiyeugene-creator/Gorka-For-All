@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "tablet-town-map-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Configurations/DA_GameConfig.uasset", "export": "both"},
+    {"path": "/Game/ITR2/BPs/UI/Map/WBPC_Map_Global.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/UI/Map/WBPC_Map_Level.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/UI/Map/WBP_FindTarget.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Misc/MapTextures/M_LevelMap_Town.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Misc/MapTextures/T_LevelMap_L_Town_Norm.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Misc/MapTextures/T_MapMask_L_Town_Norm.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Levels/_GameplayLevels/Town/L_Town_MapCapture.umap", "export": "properties"}
+  ]
+}

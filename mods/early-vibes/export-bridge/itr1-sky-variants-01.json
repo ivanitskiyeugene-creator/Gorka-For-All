@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "itr1-sky-variants-01",
+  "game": "itr1",
+  "buildId": "12525739",
+  "assets": [
+    {
+      "path": "/Game/ART2/Sequence/SequenceEnvironment_01_Buffer_01.uasset",
+      "export": "properties"
+    },
+    {
+      "path": "/Game/ART2/Sequence/SequenceEnvironment_01_Castle.uasset",
+      "export": "properties"
+    },
+    {
+      "path": "/Game/ART2/Sequence/SequenceEnvironment_01_Construction_01.uasset",
+      "export": "properties"
+    },
+    {
+      "path": "/Game/ART2/Sequence/SequenceEnvironment_01_Kolhoz_01.uasset",
+      "export": "properties"
+    },
+    {
+      "path": "/Game/ART2/Environment/SkySphere_Radius/Mi_SkySphere_Radius_01_Inst_Castle.uasset",
+      "export": "both"
+    },
+    {
+      "path": "/Game/ART2/Environment/SkySphere_Radius/Mi_SkySphere_Radius_01_Inst_Kolhoz.uasset",
+      "export": "both"
+    },
+    {
+      "path": "/Game/ART2/Environment/SkySphere_Radius/M_Radius_DebrisEffect_02_Inst.uasset",
+      "export": "both"
+    }
+  ]
+}

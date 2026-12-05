@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "sling-visual-slots-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/Mosin/BPC_WMS_Mosin_Handle.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/Mosin/BPC_WMS_Mosin_Barrel.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/Mosin/BPC_AS_MosinAim.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/SKS/BPC_WMS_SKS_Stock_Handle.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/SKS/BPC_WMS_SKS_Barrel.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/SKS/BPC_AS_SKS_Aim.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/WeaponModular/SVD/BPC_PS_SVD_Muzzles_2.uasset",
+      "export": "raw"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "v45-light-source-01",
+  "buildId": "26774878",
+  "assets": [
+    {"path": "/Game/ITR2/BPs/Items/Firearms/Attachments/Illumination/BP_Att_Flashlight_Big.uasset", "export": "both"},
+    {"path": "/Game/ITR2/BPs/Items/Firearms/Attachments/Illumination/BP_Att_Flashlight_small.uasset", "export": "both"},
+    {"path": "/Game/ITR2/BPs/Items/Firearms/Attachments/Illumination/BPA_Attachment_Flashlight.uasset", "export": "properties"},
+    {"path": "/Game/ITR2/Art/Items/Weapons/Attachments/Flashlight01/SureFire_x300UB_mod.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Items/Weapons/Attachments/Flashlight01/MI_Flashlight01.uasset", "export": "both"},
+    {"path": "/Game/ITR2/Art/Items/Weapons/Attachments/Flashlight01/T_Attach_Flashlight_BaseColor.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Items/Weapons/Attachments/Flashlight01/T_Attach_Flashlight_NM.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Items/Weapons/Attachments/Flashlight01/T_Attach_Flashlight_ORM.uasset", "export": "raw"}
+  ]
+}

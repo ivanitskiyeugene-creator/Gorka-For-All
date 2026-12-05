@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "itr1-sky-dome-01",
+  "game": "itr1",
+  "buildId": "12525739",
+  "assets": [
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/SM_SkySphere_Radius_01.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/Mi_SkySphere_Radius_01_Inst.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/M_SkySphere_Radius_01.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/T_Cloud_Tile_01_a.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/T_Cloud_Horizon_01.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/T_Cloud_Radius_01.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/T_Cloud_Horizon_02.uasset", "export": "both"},
+    {"path": "/Game/ART2/Sequence/SequenceEnvironment_01_Factory_01.uasset", "export": "properties"}
+  ]
+}

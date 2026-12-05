@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "performance-targeted-ui-detail-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/BPs/UI/Tablet/WBP_Scanner.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/UI/Tablet/TideMeter/WBP_TideMeter.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/UI/ItemInfo/RSC_ShopItemInfo.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/BPs/LevelObjects/Store/BPA_StoreWidgetUpdater.uasset", "export": "raw"}
+  ]
+}

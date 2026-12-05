@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "sling-sks-modules-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/SKS/BP_SKS_Mag_Internal.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/SKS/SKS_Parts/BP_SKS_ForeSight_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/SKS/NEW_SKS/SKS_Mag_10_Standart/WP_SKS_Mag10_Standart_Anim.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/SKS/NEW_SKS/SKS_Mag_10_Standart/T_WP_SKS_Mag_10_C.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/SKS/NEW_SKS/SKS_Receiver/WP_SKS_Receiver_rear_sight.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/SKS/NEW_SKS/SKS_Barrel_Standart/T_WP_SKS_Barrel_Standart_C.uasset",
+      "export": "raw"
+    }
+  ]
+}

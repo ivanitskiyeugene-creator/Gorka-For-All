@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "sling-rollout-route-02",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK74/BP_AKSu_Modular_base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Groza/BP_Groza.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/SR25/BP_SR25_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Bizon/BP_Bizon_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/KEDR_PP-91/BP_KEDR_PP-91_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/MP9/BP_MP9_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/Remington870_PumpAction/BP_R870_PA_Modular_Base.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/MP5/BP_MP5_Modular_Base.uasset",
+      "export": "raw"
+    }
+  ]
+}

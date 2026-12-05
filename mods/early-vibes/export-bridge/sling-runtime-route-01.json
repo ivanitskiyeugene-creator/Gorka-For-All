@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "sling-runtime-route-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/HolstersAndHolders/BPC_ItemHolster.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/HolstersAndHolders/BPC_HolsterBase.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/BPA_RadiusFirearmBase.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Components/ItemSway/BPC_ItemSway.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Configurations/Infos/DT_WeaponInfos.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Configurations/Infos/DT_WeaponModule.uasset",
+      "export": "raw"
+    }
+  ]
+}

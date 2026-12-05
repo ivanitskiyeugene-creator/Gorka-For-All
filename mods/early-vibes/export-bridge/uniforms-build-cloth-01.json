@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "uniforms-build-cloth-01",
+  "buildId": "26899127",
+  "assets": [
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Material/Arms.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Material/Jacket.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Material/Pants.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Material/PlayerColor.uasset", "export": "raw"},
+    {"path": "/Game/ITR2/Art/Characters/Player/Body/Body_01/Material/Kneepad.uasset", "export": "raw"}
+  ]
+}

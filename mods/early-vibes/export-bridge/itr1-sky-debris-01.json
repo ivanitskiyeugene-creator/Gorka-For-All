@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "itr1-sky-debris-01",
+  "game": "itr1",
+  "buildId": "12525739",
+  "assets": [
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/SM_Radius_DebrisEffect_01.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/M_Radius_DebrisEffect_01_Inst.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/M_Radius_DebrisEffect_01.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/T_RadiusEffect_Debris_01_c.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/T_RadiusEffect_Debris_01_n.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/T_RadiusEffect_Buildings_01_c.uasset", "export": "both"},
+    {"path": "/Game/ART2/Environment/SkySphere_Radius/T_RadiusEffect_Buildings_01_n.uasset", "export": "both"},
+    {"path": "/Game/KiteDemo/Environments/Foliage/Flowers/Heather/T_Ice_Noise.uasset", "export": "both"}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "sling-akm-fit-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AKM/WP_AKM_Receviver.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AKM/WP_AKM_Barrel.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AKM/WP_AKM_Stock.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AKM/WP_AKM_GripClassic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AKM/WP_AKM_Receviver_Cover_Classic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AKM/WP_AKM_handguard_classic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AKM/WP_AKM_Receiver_Sight.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AKM/WP_AKM_Dovetail.uasset",
+      "export": "raw"
+    }
+  ]
+}

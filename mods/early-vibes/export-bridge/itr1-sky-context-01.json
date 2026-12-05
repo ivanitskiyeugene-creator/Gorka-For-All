@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "id": "itr1-sky-context-01",
+  "game": "itr1",
+  "buildId": "12525739",
+  "assets": [
+    {
+      "path": "/Game/ITR/Levels/Zone/Factory/L_Zone_Factory_LightScenario_01.umap",
+      "export": "properties"
+    },
+    {
+      "path": "/Game/ART2/Environment/Blueprint/BP_EnvironmentSkyBox_Radius.uasset",
+      "export": "both"
+    },
+    {
+      "path": "/Game/ART2/Environment/Blueprint/BP_EnvironmentSkyBox_Radius_Night.uasset",
+      "export": "both"
+    }
+  ]
+}

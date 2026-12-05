@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "sling-ak74-modules-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK_Parts/AK74_AKM_Parts/BP_Ak74_Stock_Wood.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK_Parts/AK74_AKM_Parts/BP_Ak74_Handguard_Wood.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK_Parts/AK74_AKM_Parts/BP_Ak74_Lid_Basic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK_Parts/BP_AK_Ak74_Handle_Basic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/WP_AK74_Parts_WP_AK74_Stock_Wood.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/WP_AK74_Parts_WP_AK74_Handguard_Classic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/WP_AK74_Parts_WP_AK74_Pistol_Grip_Classic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/WP_AK74_Parts_WP_AK74_Receiver_Barrel.uasset",
+      "export": "raw"
+    }
+  ]
+}

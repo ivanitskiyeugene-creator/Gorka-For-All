@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "worn-ak74-materials-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/MI_AK74_Receiver.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/MI_AK74_Stock_wood.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/MI_AK74_Handguard_Wood.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/MI_AK74_Mag_30_Red.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/MI_AK74_Grip_Classic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Attachments/MuzzleDevices/MuzzleAK74/MI_Muzzle_AK74.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Attachments/MuzzleDevices/MuzzleAK74/Muzzle_74Std_Base_Color.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Attachments/MuzzleDevices/MuzzleAK74/Muzzle_74Std_ORM.uasset",
+      "export": "raw"
+    }
+  ]
+}

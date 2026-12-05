@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "performance-targeted-ui-02",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/LevelObjects/Store/BPC_WidgetOptimiser.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/LevelObjects/Store/BPA_StoreShelfBase.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/UI/Store/ItemDisplayShelf/WBP_ShelfCategory.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Tablet/BP_Tablet.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/UI/Tablet/WBP_Tablet_UI.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Player/BP_PlayerPostProcessMesh.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Player/BPC_PlayerBracelet.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Player/BPC_InfoController.uasset",
+      "export": "raw"
+    }
+  ]
+}

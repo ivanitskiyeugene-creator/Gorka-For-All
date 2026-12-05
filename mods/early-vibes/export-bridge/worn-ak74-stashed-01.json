@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "worn-ak74-stashed-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK74/BP_AK74_Modular_S.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/Items/Firearms/Primary/AK74/AK74_Parts/BP_Ak74_Barrel_Base_S.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/MI_AK74_Receiver_without_logo.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/T_WP_AK74_Receiver_without_logo_C.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/T_WP_AK74_Receiver_without_logo_ORM.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/MI_AK74_Barrel.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/MI_AK74_Receiver_cover_classic.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Items/Weapons/Rifles/AK74N/Textures/New/MI_AK74_Barrel_S.uasset",
+      "export": "raw"
+    }
+  ]
+}

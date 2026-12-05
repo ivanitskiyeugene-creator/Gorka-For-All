@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "pc-pouch-owner-01",
+  "buildId": "26899127",
+  "assets": [
+    {
+      "path": "/Game/ITR2/BPs/Items/Equipment/Modules/BPA_Module.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/HolstersAndHolders/BP_HolderVolume_Pouch_C.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/BPs/HolstersAndHolders/BP_HolderVolume.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Characters/Pouche/Vest_Pouch/TacticalPouch.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Art/Characters/Backpack/Material/MI_WeighterVest.uasset",
+      "export": "raw"
+    },
+    {
+      "path": "/Game/ITR2/Configurations/Infos/DT_GeneralItemInfos.uasset",
+      "export": "raw"
+    }
+  ]
+}
