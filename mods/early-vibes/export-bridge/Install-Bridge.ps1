@@ -25,7 +25,7 @@ $bundledExe = Join-Path $bundledApp 'EarlyVibes.ExportBridge.exe'
 $hasBundledPublish = Test-Path -LiteralPath $bundledExe -PathType Leaf
 $dotnet = Get-Command dotnet.exe -CommandType Application -ErrorAction SilentlyContinue
 if (-not $hasBundledPublish -and (-not $dotnet -or -not ((& $dotnet.Source --list-sdks) -match '^10\.'))) {
-    throw 'This source-only setup needs the Microsoft .NET 10 SDK. Use the full Windows package to install without the SDK.'
+    throw 'This source-only setup requires the Microsoft .NET 10 SDK. Install the SDK before running this setup.'
 }
 
 # Inspect only local Steam library metadata. Windows paths never go to Drive.
