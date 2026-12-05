@@ -70,6 +70,24 @@ jobs:
             --configuration Release --no-build --no-restore -- --self-test
           if ($LASTEXITCODE -ne 0) { throw 'Windows Bridge self-test failed.' }
 
+      - name: Parse Bridge PowerShell setup and removal scripts
+        shell: pwsh
+        run: |
+          $scriptRoot = './mods/early-vibes/export-bridge'
+          $scripts = @('Install-Bridge.ps1', 'Install-ITR1.ps1', 'Install-ITR2-EA.ps1',
+            'Remove-Bridge.ps1', 'Remove-ITR1.ps1', 'Remove-ITR2-EA.ps1')
+          foreach ($name in $scripts) {
+            $tokens = $null
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile(
+              (Join-Path $scriptRoot $name), [ref]$tokens, [ref]$errors) | Out-Null
+            if ($errors.Count -gt 0) {
+              $errors | ForEach-Object { Write-Error $_.Message }
+              throw "PowerShell syntax validation failed: $name"
+            }
+            Write-Host "PowerShell syntax OK: $name"
+          }
+
       - name: Runtime smoke against pinned CUE4Parse NuGet fixtures
         shell: pwsh
         run: |
