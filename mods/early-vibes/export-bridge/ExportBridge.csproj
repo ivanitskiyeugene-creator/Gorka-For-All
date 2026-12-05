@@ -14,4 +14,7 @@
     <!-- Override transitive 9.0.0 with the patched release for GHSA-73j8-2gch-69rq. -->
     <PackageReference Include="Microsoft.Bcl.Memory" Version="[9.0.14]" />
   </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="tests/**/*.cs" />
+  </ItemGroup>
 </Project>
