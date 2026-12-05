@@ -20,9 +20,12 @@ function Test-InDirectory([string]$Path, [string]$Parent) {
 if (Get-ScheduledTask -TaskName $taskName -TaskPath '\' -ErrorAction SilentlyContinue) {
     throw 'The bridge is already installed. Run Remove-Bridge.ps1 before reinstalling.'
 }
+$bundledApp = Join-Path $PSScriptRoot 'publish'
+$bundledExe = Join-Path $bundledApp 'EarlyVibes.ExportBridge.exe'
+$hasBundledPublish = Test-Path -LiteralPath $bundledExe -PathType Leaf
 $dotnet = Get-Command dotnet.exe -CommandType Application -ErrorAction SilentlyContinue
-if (-not $dotnet -or -not ((& $dotnet.Source --list-sdks) -match '^10\.')) {
-    throw 'Install the Microsoft .NET 10 SDK once, then run this setup again.'
+if (-not $hasBundledPublish -and (-not $dotnet -or -not ((& $dotnet.Source --list-sdks) -match '^10\.'))) {
+    throw 'This source-only setup needs the Microsoft .NET 10 SDK. Use the full Windows package to install without the SDK.'
 }
 
 # Inspect only local Steam library metadata. Windows paths never go to Drive.
@@ -119,10 +122,22 @@ $localOodle = Resolve-Oodle $OodleLibrary
 
 $app = Join-Path $install 'app'
 $exe = Join-Path $app 'EarlyVibes.ExportBridge.exe'
-New-Item -ItemType Directory -Force -Path $install | Out-Null
-& $dotnet.Source publish (Join-Path $PSScriptRoot 'ExportBridge.csproj') -c Release -r win-x64 --self-contained true `
-    -p:OutputType=WinExe -p:RestoreSources=https://api.nuget.org/v3/index.json -o $app
-if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $exe -PathType Leaf)) { throw 'Publish failed. No task registered.' }
+New-Item -ItemType Directory -Force -Path $install, $app | Out-Null
+if ($hasBundledPublish) {
+    $requiredPublishFiles = @('EarlyVibes.ExportBridge.exe', 'EarlyVibes.ExportBridge.dll',
+        'EarlyVibes.ExportBridge.deps.json', 'EarlyVibes.ExportBridge.runtimeconfig.json')
+    foreach ($name in $requiredPublishFiles) {
+        if (-not (Test-Path -LiteralPath (Join-Path $bundledApp $name) -PathType Leaf)) {
+            throw "Bundled Windows publish is incomplete ($name). No task registered."
+        }
+    }
+    Copy-Item -Path (Join-Path $bundledApp '*') -Destination $app -Recurse -Force
+    Write-Host 'Using the bundled self-contained Windows x64 build.'
+} else {
+    & $dotnet.Source publish (Join-Path $PSScriptRoot 'ExportBridge.csproj') -c Release -r win-x64 --self-contained true `
+        -p:OutputType=WinExe -p:RestoreSources=https://api.nuget.org/v3/index.json -o $app
+    if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $exe -PathType Leaf)) { throw 'Publish failed. No task registered.' }
+}
 function Get-BridgeFailure([string]$Arguments) {
     $check = Start-Process -FilePath $exe -ArgumentList $Arguments -WorkingDirectory $install -Wait -PassThru
     if ($check.ExitCode -eq 0) { return $null }

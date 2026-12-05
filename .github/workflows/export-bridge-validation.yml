@@ -129,3 +129,12 @@ jobs:
           Get-Item -LiteralPath $exe | Select-Object FullName, Length
           & $exe --self-test
           if ($LASTEXITCODE -ne 0) { throw 'Published Windows executable self-test failed.' }
+
+      - name: Upload tested Windows x64 build
+        uses: actions/upload-artifact@v4
+        with:
+          name: export-bridge-win-x64
+          path: ${{ runner.temp }}/export-bridge-win-x64/
+          if-no-files-found: error
+          compression-level: 9
+          retention-days: 14
