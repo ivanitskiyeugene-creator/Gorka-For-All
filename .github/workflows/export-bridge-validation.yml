@@ -17,12 +17,16 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           persist-credentials: false
+          sparse-checkout: |
+            /mods/early-vibes/export-bridge/
+            /.github/workflows/export-bridge-validation.yml
+          sparse-checkout-cone-mode: false
 
       - name: Install .NET 10 SDK
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v5
         with:
           dotnet-version: '10.0.x'
 
@@ -37,14 +41,20 @@ jobs:
       - name: Verify restored CUE4Parse package identity
         shell: pwsh
         run: |
-          $packageDir = Join-Path $env:USERPROFILE '.nuget\packages\cue4parse\1.2.2.202611'
-          if (-not (Test-Path -LiteralPath (Join-Path $packageDir '.nupkg.sha512'))) {
+          $assetsPath = '.\\mods\\early-vibes\\export-bridge\\obj\\project.assets.json'
+          $assets = Get-Content -LiteralPath $assetsPath -Raw | ConvertFrom-Json
+          $identity = $assets.libraries.PSObject.Properties['CUE4Parse/1.2.2.202611']
+          if (-not $identity -or $identity.Value.type -ne 'package') {
             throw 'Pinned CUE4Parse 1.2.2.202611 package was not restored.'
           }
-          Write-Host 'Restored package: CUE4Parse 1.2.2.202611 from the explicit nuget.org source.'
-          Get-Content -LiteralPath (Join-Path $packageDir '.nupkg.sha512')
-          $archive = Get-ChildItem -LiteralPath $packageDir -Filter '*.nupkg' -File | Select-Object -First 1
-          if ($archive) { Get-FileHash -LiteralPath $archive.FullName -Algorithm SHA256 }
+          Write-Host "Restored package: CUE4Parse $($identity.Value.version) from the explicit nuget.org source."
+          Write-Host "NuGet SHA-512: $($identity.Value.sha512)"
+          $packageRoot = $assets.packageFolders.PSObject.Properties | Select-Object -First 1 -ExpandProperty Name
+          $packageDir = Join-Path $packageRoot $identity.Value.path
+          $assembly = Get-ChildItem -LiteralPath $packageDir -Filter 'CUE4Parse.dll' -File -Recurse |
+            Select-Object -First 1
+          if (-not $assembly) { throw 'Restored CUE4Parse package assembly is missing.' }
+          Get-FileHash -LiteralPath $assembly.FullName -Algorithm SHA256
 
       - name: Standard .NET build
         shell: pwsh
