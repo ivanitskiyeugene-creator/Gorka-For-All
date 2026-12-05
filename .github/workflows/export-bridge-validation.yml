@@ -41,7 +41,7 @@ jobs:
       - name: Verify restored CUE4Parse package identity
         shell: pwsh
         run: |
-          $assetsPath = '.\\mods\\early-vibes\\export-bridge\\obj\\project.assets.json'
+          $assetsPath = './mods/early-vibes/export-bridge/obj/project.assets.json'
           $assets = Get-Content -LiteralPath $assetsPath -Raw | ConvertFrom-Json
           $identity = $assets.libraries.PSObject.Properties['CUE4Parse/1.2.2.202611']
           if (-not $identity -or $identity.Value.type -ne 'package') {
@@ -69,6 +69,26 @@ jobs:
           dotnet run --project .\mods\early-vibes\export-bridge\ExportBridge.csproj `
             --configuration Release --no-build --no-restore -- --self-test
           if ($LASTEXITCODE -ne 0) { throw 'Windows Bridge self-test failed.' }
+
+      - name: Runtime smoke against pinned CUE4Parse NuGet fixtures
+        shell: pwsh
+        run: |
+          $tagCommit = 'e76778c10ed25860e11ec488750753224d067d87'
+          $archive = Join-Path $env:RUNNER_TEMP 'cue4parse-pinned-fixtures.zip'
+          $extract = Join-Path $env:RUNNER_TEMP 'cue4parse-pinned-fixtures'
+          Invoke-WebRequest -Uri "https://codeload.github.com/FabianFG/CUE4Parse/zip/$tagCommit" -OutFile $archive
+          Expand-Archive -LiteralPath $archive -DestinationPath $extract
+          $upstream = Get-ChildItem -LiteralPath $extract -Directory | Select-Object -First 1
+          if (-not $upstream) { throw 'Pinned CUE4Parse source archive did not extract.' }
+          $fixtures = Join-Path $upstream.FullName 'CUE4Parse.Tests/Fixtures/UE5_8/IoStore/Tagged'
+          if (-not (Test-Path -LiteralPath (Join-Path $fixtures 'Uncompressed'))) {
+            throw 'Pinned UE5.8 IoStore fixtures are missing.'
+          }
+          $fixtureProject = './mods/early-vibes/export-bridge/tests/FixtureSmoke/FixtureSmoke.csproj'
+          dotnet restore $fixtureProject --source https://api.nuget.org/v3/index.json --nologo
+          if ($LASTEXITCODE -ne 0) { throw 'Fixture smoke project restore failed.' }
+          dotnet run --project $fixtureProject --configuration Release --no-restore -- $fixtures
+          if ($LASTEXITCODE -ne 0) { throw 'Pinned CUE4Parse NuGet fixture smoke failed.' }
 
       - name: Self-contained Windows x64 publish
         shell: pwsh
